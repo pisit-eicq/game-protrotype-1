@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 483851771310176687}
   - component: {fileID: 8117668953338948717}
   - component: {fileID: 3982839479892464310}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Bullet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -82,7 +82,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 20
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
   m_Color: {r: 1, g: 0.714995, b: 0.1490565, a: 1}
@@ -108,6 +108,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   force: 5
+  lifeTime: 3
 --- !u!50 &8117668953338948717
 Rigidbody2D:
   serializedVersion: 5

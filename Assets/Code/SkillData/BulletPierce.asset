@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a4eaa0a3e0ae94a4b9515619cf5b3f9c, type: 3}
+  m_Name: BulletPierce
+  m_EditorClassIdentifier: Assembly-CSharp::SkillData
+  skillID: 3
+  skillName: Skill4
+  isPassive: 1
+  descriptionPerLevel:
+  - 
+  - 
+  - 
+  icon: {fileID: 0}
+  valuePerLevel:
+  - 0
+  - 0
+  - 0
+  countPerLevel: 050000000000000000000000i
+  prefab: {fileID: 0}
