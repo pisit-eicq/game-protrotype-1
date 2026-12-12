@@ -21,8 +21,8 @@ MonoBehaviour:
   - 
   icon: {fileID: 0}
   valuePerLevel:
-  - 0
-  - 0
-  - 0
+  - 180
+  - 180
+  - 180
   countPerLevel: 010000000300000005000000i
   prefab: {fileID: 3736394632716942008, guid: 825e0380d8452fb479c1b0d1346449df, type: 3}
