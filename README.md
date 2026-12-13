@@ -4,7 +4,7 @@ A 2D game built with **Unity**. Control a ball-shaped player that propels itself
 
 ---
 
-## 🎮 Core Gameplay & Mechanics
+## Core Gameplay & Mechanics
 
 * **Recoil-Based Movement:** Left-clicking fires a projectile toward the cursor's position while simultaneously pushing the player in the opposite direction, which serves to propel the character across the scene.
 * **Wave-Based Enemy AI:** Enemies spawn outside the camera viewport and pursue the player continuously.
